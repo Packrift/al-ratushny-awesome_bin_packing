@@ -142,6 +142,8 @@ packing problem** S. Martello & P. Toth.
 
 - https://www.euro-online.org/websites/esicup/data-sets/#1535972134887-953d6528-5b82 **Datasets for 1D, 2D & 3D**
 
+- https://packrift.github.io/packaging-optimization-benchmark-corpus/ **Packrift Packaging Optimization Benchmark Corpus** public SKU-specific benchmark corpus for dimensional-weight checks, carton-fit boundaries, cube-utilization, and warehouse packaging planning scenarios
+
 - https://people.sc.fsu.edu/~jburkardt/datasets/bin_packing/bin_packing.html **small datasets**
 
 - https://site.unibo.it/operations-research/en/research/library-of-codes-and-instances-1 **Operations Research at University of Bologna**
